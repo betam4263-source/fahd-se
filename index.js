@@ -12,8 +12,8 @@ app.use(cors());
 app.use(require('morgan')('dev'))
 
 const emailData = {
-  user: "a38244486@gmail.com",
-  pass: "zojn mhzk kasv capu",
+  user: "karamalwaiedzoubi@gmail.com",
+  pass: "ujpa mlwn hnhx uaku",
   // user: "saudiabsher1990@gmail.com",
   // pass: "qlkg nfnn xaeq fitz",
 };
